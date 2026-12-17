@@ -1,0 +1,20 @@
+{
+  "name": "ha-casa-cards",
+  "version": "0.1.0",
+  "description": "Home Assistant cards with a native look: composable summary card and rooms overview",
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "build": "vite build",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "lit": "^3.2.1"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.2",
+    "vite": "^6.0.7",
+    "vitest": "^2.1.8"
+  }
+}

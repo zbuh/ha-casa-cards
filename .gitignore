@@ -1,0 +1,3 @@
+node_modules
+dist/
+# node_modules é um symlink para fora da config (/data/home/.cache/casa-cards/node_modules no add-on): não entra nos backups
